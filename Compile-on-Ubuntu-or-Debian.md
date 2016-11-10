@@ -11,3 +11,5 @@
 2. git clone https://github.com/Marisa-Chan/UA_source.git
 3. cd UA_source/src
 4. make nix
+
+Next step [[install and run game|Installing game]]
