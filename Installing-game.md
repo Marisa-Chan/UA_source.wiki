@@ -3,7 +3,7 @@
 3. Copy **res** directory from UA_source into installation directory
 4. Copy **UA_source/locale/language.lng** into **locale** in installation directory
 5. Create folder **fonts** in installation directory and place fonts with names: arial.ttf dungeon.ttf mssans.ttf
-6. Run binary **UA_source** in installation directory (or open terminal in installed directory and type ./UA_source)
+6. Run binary **UA_source** in installation directory (or open terminal in installed directory and type **./UA_source**)
 
 ### Music
 1. Rip music in ogg format from Urban Assault CD
