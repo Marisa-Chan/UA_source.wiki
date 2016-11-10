@@ -1,7 +1,7 @@
 1. Install Urban Assault on windows or by wine or copy "Game" directory from install CD
 2. Copy compiled binary **UA_source** from UA_source/src/ into installation directory
 3. Copy **res** directory from UA_source into installation directory
-4. Copy UA_source/locale/language.lng into **locale** in installation directory
+4. Copy **UA_source/locale/language.lng** into **locale** in installation directory
 5. Create folder **fonts** in installation directory and place fonts with names: arial.ttf dungeon.ttf mssans.ttf
 6. Run binary **UA_source** in installation directory (or open terminal in installed directory and type ./UA_source)
 
