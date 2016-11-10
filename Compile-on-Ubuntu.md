@@ -1,5 +1,3 @@
-### Compiling on Ubuntu
-
 ## Installing dependencies
 
 1. Open terminal
