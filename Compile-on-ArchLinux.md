@@ -1,0 +1,13 @@
+## Installing dependencies
+
+1. Open terminal
+2. su
+3. pacman -S gcc make git sdl2 sdl2_ttf openal libvorbis
+
+
+## Compile
+
+1. Open terminal
+2. git clone https://github.com/Marisa-Chan/UA_source.git
+3. cd UA_source/src
+4. make nix
