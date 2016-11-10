@@ -1,5 +1,5 @@
 Welcome to the UA_source wiki!
 ### Compiling
-* [[Ubuntu|Compile on Ubuntu]]
-* [[Debian|Compile on Debian]]
+* [[Ubuntu|Compile on Ubuntu or Debian]]
+* [[Debian|Compile on Ubuntu or Debian]]
 * [[ArchLinux|Compile on ArchLinux]]
