@@ -1,0 +1,15 @@
+### Compiling on Ubuntu
+
+## Installing dependencies
+
+1. Open terminal
+2. sudo su
+3. apt-get install git g++ make libsdl2-dev libsdl2-ttf-dev libopenal-dev libvorbis-dev
+
+
+## Compile
+
+1. Open terminal
+2. git clone https://github.com/Marisa-Chan/UA_source.git
+3. cd UA_source/src
+4. make nix
