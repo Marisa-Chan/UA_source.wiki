@@ -6,7 +6,7 @@
 6. Run binary **UA_source** in installation directory (or open terminal in installed directory and type **./UA_source**)
 
 ### Fonts
-Also if you prefer original fonts then copy "Dungeon", "Arial", "Microsoft Sans Serif" into **fonts** directory. They will be used instead of free analogues.
+If you prefer original fonts then copy "Dungeon", "Arial", "Microsoft Sans Serif" into **fonts** directory. They will be used instead of free analogues.
 
 ### Music
 1. Rip music in ogg format from Urban Assault CD
