@@ -1,4 +1,4 @@
-* New fractions ID's (up to 32). Needs update many data fields because it's contain only 8 elements or 8-bit masks. Maybe rework it as something dynamic
+* New factions ID's (up to 32). Needs update many data fields because it's contain only 8 elements or 8-bit masks. Maybe rework it as something dynamic
 * Video files player. But what to do? Only one/two formats support or take a type/glue/snot and attach huge ffmpeg and have a nice day when compile it for win %(
 * Replace all memset() shit. Make init() for all data structures and replace this ugly thing, because it's can't handle things like std::list and other
 * Detach display class from bitmap for simplify interfaces
