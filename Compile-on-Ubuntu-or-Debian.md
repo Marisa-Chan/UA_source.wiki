@@ -2,7 +2,7 @@
 
 1. Open terminal
 2. sudo su
-3. apt-get install git g++ make libsdl2-dev libsdl2-image-dev libsdl2-ttf-dev libopenal-dev libvorbis-dev
+3. apt-get install git g++ make libsdl2-dev libsdl2-image-dev libsdl2-ttf-dev libsdl2-net-dev libopenal-dev libvorbis-dev
 
 
 ## Compile
