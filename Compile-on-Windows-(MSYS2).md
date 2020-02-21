@@ -16,32 +16,32 @@
 
 1. Open `C:\msys32\mingw32\bin`
 2. Copy following dll's into game folder:
-`libbz2-1.dll
-libfreetype-6.dll
-libgcc_s_dw2-1.dll
-libglib-2.0-0.dll
-libgraphite2.dll
-libharfbuzz-0.dll
-libiconv-2.dll
-libintl-8.dll
-libjpeg-8.dll
-liblzma-5.dll
-libogg-0.dll
-libopenal-1.dll
-libpcre-1.dll
-libpng16-16.dll
-libstdc++-6.dll
-libtiff-5.dll
-libvorbis-0.dll
-libvorbisfile-3.dll
-libwebp-7.dll
-libwinpthread-1.dll
-libzstd.dll
-SDL2.dll
-SDL2_image.dll
-SDL2_net.dll
-SDL2_ttf.dll
-zlib1.dll`
+`* libbz2-1.dll
+* libfreetype-6.dll
+* libgcc_s_dw2-1.dll
+* libglib-2.0-0.dll
+* libgraphite2.dll
+* libharfbuzz-0.dll
+* libiconv-2.dll
+* libintl-8.dll
+* libjpeg-8.dll
+* liblzma-5.dll
+* libogg-0.dll
+* libopenal-1.dll
+* libpcre-1.dll
+* libpng16-16.dll
+* libstdc++-6.dll
+* libtiff-5.dll
+* libvorbis-0.dll
+* libvorbisfile-3.dll
+* libwebp-7.dll
+* libwinpthread-1.dll
+* libzstd.dll
+* SDL2.dll
+* SDL2_image.dll
+* SDL2_net.dll
+* SDL2_ttf.dll
+* zlib1.dll`
 
 
 Next step [[install and run game|Installing game]]
