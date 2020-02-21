@@ -9,7 +9,7 @@
 1. Open `MSYS2 MinGW 32-bit` terminal window and change directory where you want to compile exe.
 2. Download sources with `git clone https://github.com/Marisa-Chan/UA_source.git` or extract zip file downloaded by hands
 3. `cd UA_source/src`
-4. `make win32`
+4. `make win32 -j 4`
 
 
 Next step [[install and run game|Installing game]]
