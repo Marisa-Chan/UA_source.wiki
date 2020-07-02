@@ -17,6 +17,8 @@
 1. Open `C:\msys32\mingw32\bin`
 2. Copy following dll's into game folder:
 
+* libbrotlicommon.dll
+* libbrotlidec.dll
 * libbz2-1.dll
 * libfreetype-6.dll
 * libgcc_s_dw2-1.dll
