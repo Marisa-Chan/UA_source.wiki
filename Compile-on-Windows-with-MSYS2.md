@@ -51,5 +51,6 @@ Next step [[install and run game|Installing game]]
 
 1. Open `MSYS2 MinGW 32-bit` terminal window and change directory where you want to compile exe.
 2. `cd UA_source/src`
-3. `make clean`
-4. `make msys -j 4`
+3. `git pull`
+4. `make clean`
+5. `make msys -j 4`
