@@ -4,6 +4,7 @@ Welcome to the UA_source wiki!
 * [[Debian|Compile on Ubuntu or Debian]]
 * [[ArchLinux|Compile on ArchLinux]]
 * [[Windows (MSYS2)|Compile on windows with MSYS2]]
+* [[Windows XP|Compile on windows with old MSYS2]]
 
 [[Installing game|Installing game]]
 
