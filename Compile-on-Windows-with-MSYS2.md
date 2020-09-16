@@ -1,9 +1,8 @@
 ## Installing dependencies
 
-1. Download and install old [MSYS2 20160205](http://repo.msys2.org/distrib/i686/msys2-i686-20160205.exe)
+1. Download and install [MSYS2](https://www.msys2.org/)
 2. Open `MSYS2 MSYS` terminal window
-3. Important - do not update packages list with `pacman -Sy`
-4. Install packages with `pacman -S mingw-w64-i686-gcc make git mingw-w64-i686-openal mingw-w64-i686-SDL2 mingw-w64-i686-SDL2_image mingw-w64-i686-SDL2_net mingw-w64-i686-SDL2_ttf mingw-w64-i686-libvorbis`
+3. Install packages with `pacman -Sy --disable-download-timeout mingw-w64-i686-gcc make git mingw-w64-i686-openal mingw-w64-i686-SDL2 mingw-w64-i686-SDL2_image mingw-w64-i686-SDL2_net mingw-w64-i686-SDL2_ttf mingw-w64-i686-libvorbis`
 
 ## Compile
 
@@ -17,10 +16,13 @@
 
 1. Open `C:\msys32\mingw32\bin`
 2. Copy following dll's into game folder:
+   * libbrotlicommon.dll
+   * libbrotlidec.dll
    * libbz2-1.dll
    * libfreetype-6.dll
    * libgcc_s_dw2-1.dll
    * libglib-2.0-0.dll
+   * libgraphite2.dll
    * libharfbuzz-0.dll
    * libiconv-2.dll
    * libintl-8.dll
@@ -28,14 +30,15 @@
    * liblzma-5.dll
    * libogg-0.dll
    * libopenal-1.dll
+   * libpcre-1.dll
    * libpng16-16.dll
    * libstdc++-6.dll
    * libtiff-5.dll
    * libvorbis-0.dll
    * libvorbisfile-3.dll
-   * libwebp-6.dll
+   * libwebp-7.dll
    * libwinpthread-1.dll
-   * NUCLEUS.INI
+   * libzstd.dll
    * SDL2.dll
    * SDL2_image.dll
    * SDL2_net.dll
