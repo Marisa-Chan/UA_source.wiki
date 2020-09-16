@@ -35,7 +35,6 @@
    * libvorbisfile-3.dll
    * libwebp-6.dll
    * libwinpthread-1.dll
-   * NUCLEUS.INI
    * SDL2.dll
    * SDL2_image.dll
    * SDL2_net.dll
