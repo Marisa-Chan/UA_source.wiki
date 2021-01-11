@@ -19,6 +19,7 @@
    * libbrotlicommon.dll
    * libbrotlidec.dll
    * libbz2-1.dll
+   * libdeflate.dll
    * libfreetype-6.dll
    * libgcc_s_dw2-1.dll
    * libglib-2.0-0.dll
