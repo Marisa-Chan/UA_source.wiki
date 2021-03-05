@@ -2,7 +2,7 @@
 
 1. Open terminal
 2. `su`
-3. `pacman -S gcc make git sdl2 sdl2_image sdl2_ttf sdl2_net openal libvorbis`
+3. `pacman -S gcc make git sdl2 sdl2_image sdl2_ttf sdl2_net openal libvorbis ffmpeg`
 
 
 ## Compile
