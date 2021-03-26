@@ -2,12 +2,12 @@
 
 1. Download old MSYS2 20160205 with package cache from this [repo](https://github.com/Marisa-Chan/UA_source_XP_build) ([or direct link to zip](https://github.com/Marisa-Chan/UA_source_XP_build/archive/refs/heads/main.zip))
 2. Install msys2 by msys2-i686-20160205.exe
-3. Copy packages from downloaded "pkg_cache" into Msys2's "/var/cache/pacman/pkg/". E.g. "C:\msys32\var\cache\pacman\pkg"
+3. Copy packages from downloaded `pkg_cache` into Msys2's `/var/cache/pacman/pkg/`. E.g. `C:\msys32\var\cache\pacman\pkg`
 4. Open `MSYS2 MSYS` terminal window
 5. Important - do not update packages list with `pacman -Sy`
 6. Install packages with `pacman -S mingw-w64-i686-gcc make git mingw-w64-i686-openal mingw-w64-i686-SDL2 mingw-w64-i686-SDL2_image mingw-w64-i686-SDL2_net mingw-w64-i686-SDL2_ttf mingw-w64-i686-libvorbis mingw-w64-i686-ffmpeg`
 7. Now you need update some packages that has bugs and may result your tank will unable to climb high hill:
-8. In MSYS2 window change current directory to where "update/" of downloaded repo cache ( E.g. `cd /c/downloaded/repo/update/` )
+8. In MSYS2 window change current directory to where `update/` of downloaded `repo cache` ( E.g. `cd /c/downloaded/repo/update/` )
 9. Type `pacman -U mingw-w64-i686-crt-git-5.0.0.4609.566d621-1-any.pkg.tar.xz mingw-w64-i686-openal-1.21.0-1-any.pkg.tar.xz` and install new package versions.
 
 ## Compile
@@ -65,5 +65,5 @@ Next step [[install and run game|Installing game]]
 1. Open `MSYS2 MinGW 32-bit` terminal window and change directory where you want to compile exe.
 2. `cd UA_source/src`
 3. `git pull`
-4. Just delete "obj" folder in "UA_source/src/"
+4. Just delete "obj" folder in `UA_source/src/`
 5. `make msys -j 4`
