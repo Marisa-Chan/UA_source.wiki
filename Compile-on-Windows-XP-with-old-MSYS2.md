@@ -8,7 +8,7 @@
 6. Install packages with `pacman -S mingw-w64-i686-gcc make git mingw-w64-i686-openal mingw-w64-i686-SDL2 mingw-w64-i686-SDL2_image mingw-w64-i686-SDL2_net mingw-w64-i686-SDL2_ttf mingw-w64-i686-libvorbis mingw-w64-i686-ffmpeg`
 7. Now you need update some packages that has bugs and may result your tank will unable to climb high hill:
 8. In MSYS2 window change current directory to where `update/` of downloaded `repo cache` ( E.g. `cd /c/downloaded/repo/update/` )
-9. Type `pacman -U mingw-w64-i686-crt-git-5.0.0.4609.566d621-1-any.pkg.tar.xz mingw-w64-i686-openal-1.21.0-1-any.pkg.tar.xz` and install new package versions.
+9. Type `pacman -U mingw-w64-i686-crt-git-5.0.0.4609.566d621-1-any.pkg.tar.xz mingw-w64-i686-openal-1.18.2-1-any.pkg.tar.xz mingw-w64-i686-ffmpeg-2.8.5-2-any.pkg.tar.xz mingw-w64-i686-libvpx-1.5.0-1-any.pkg.tar.xz` and install new package versions.
 
 ## Compile
 
