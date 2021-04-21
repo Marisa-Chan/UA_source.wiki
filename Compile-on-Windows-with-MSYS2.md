@@ -2,7 +2,7 @@
 
 1. Download and install [MSYS2](https://www.msys2.org/)
 2. Open `MSYS2 MSYS` terminal window
-3. Install packages with `pacman -Sy --disable-download-timeout mingw-w64-i686-gcc make git mingw-w64-i686-openal mingw-w64-i686-SDL2 mingw-w64-i686-SDL2_image mingw-w64-i686-SDL2_net mingw-w64-i686-SDL2_ttf mingw-w64-i686-libvorbis mingw-w64-i686-ffmpeg`
+3. Install packages with `pacman -Sy --disable-download-timeout mingw-w64-i686-gcc make git mingw-w64-i686-openal mingw-w64-i686-SDL2 mingw-w64-i686-SDL2_image mingw-w64-i686-SDL2_net mingw-w64-i686-SDL2_ttf mingw-w64-i686-libvorbis mingw-w64-i686-ffmpeg mingw-w64-i686-lua`
 
 ## Compile
 
@@ -78,6 +78,7 @@
    * libx265.dll
    * libxml2-2.dll
    * libzstd.dll
+   * lua53.dll
    * SDL2.dll
    * SDL2_image.dll
    * SDL2_net.dll
