@@ -73,6 +73,7 @@
    * libwinpthread-1.dll
    * libx264-146.dll
    * libxml2-2.dll
+   * lua53.dll
    * SDL2.dll
    * SDL2_image.dll
    * SDL2_net.dll
