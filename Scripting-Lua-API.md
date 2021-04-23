@@ -72,3 +72,9 @@
 * `power`
 * `effpwr`
 
+## Sector info fields
+* `owner`
+* `w_type`
+* `x`
+* `y`
+* `type_id`
