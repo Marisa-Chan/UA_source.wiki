@@ -7,3 +7,12 @@
 
 ### System:
 * `RunScript(scriptName)` - Load and run another lua script
+
+### World:
+* `Handle` - world handle used in functions call
+* `IsRoboMapOpen(Handle)` - return is map window opened (needed for tutorial scripts)
+* `ExitTutorialWindow(Handle)` - show exit tutorial window
+* `GetGates(Handle)` - return gates info table
+* `GetPowerStations(Handle)` - return power stations info table
+* `GetSectorInfo(SectorHandle)` - return info table of sector handle
+* `GetSector(Handle, x, y)` - return sector handle
