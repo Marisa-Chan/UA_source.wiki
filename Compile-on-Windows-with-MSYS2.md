@@ -78,7 +78,7 @@
    * libx265.dll
    * libxml2-2.dll
    * libzstd.dll
-   * lua53.dll
+   * lua54.dll
    * SDL2.dll
    * SDL2_image.dll
    * SDL2_net.dll
