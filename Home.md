@@ -8,6 +8,5 @@ Welcome to the UA_source wiki!
 
 [[Installing game|Installing game]]
 
-[[TODO]]
 
 [[Scripting Lua API]]
