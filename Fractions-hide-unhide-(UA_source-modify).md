@@ -1,4 +1,4 @@
-After [commit 1](https://github.com/Marisa-Chan/UA_source/commit/669d7a6b4755fec0d51e4dc6e13163025785f6ba) and [commit 2](https://github.com/Marisa-Chan/UA_source/commit/97b5f88142163351620ca0dedaae6c5b8e52af95) all builds after Apr 7, 2023 will have ability to configure hide/unhide fractions for whole "world", level or just unit.
+With [commit 1](https://github.com/Marisa-Chan/UA_source/commit/669d7a6b4755fec0d51e4dc6e13163025785f6ba) and [commit 2](https://github.com/Marisa-Chan/UA_source/commit/97b5f88142163351620ca0dedaae6c5b8e52af95) all builds after **Apr 7, 2023** will have ability to configure hide/unhide fractions for whole "world", level or just unit.
 
 ***
 
