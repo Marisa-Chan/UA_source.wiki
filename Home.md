@@ -13,4 +13,4 @@ Welcome to the UA_source wiki!
 
 
 ### Modify
-* [[https://github.com/Marisa-Chan/UA_source/wiki/Fractions-hide-unhide-(UA_source-modify)| Hide/Unhide fractions and units]]
+* [[Hide/Unhide fractions and units|https://github.com/Marisa-Chan/UA_source/wiki/Fractions-hide-unhide-(UA_source-modify)]]
