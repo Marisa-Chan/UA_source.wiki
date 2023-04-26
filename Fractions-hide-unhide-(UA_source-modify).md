@@ -1,14 +1,14 @@
-With [commit 1](https://github.com/Marisa-Chan/UA_source/commit/669d7a6b4755fec0d51e4dc6e13163025785f6ba) and [commit 2](https://github.com/Marisa-Chan/UA_source/commit/97b5f88142163351620ca0dedaae6c5b8e52af95) all builds after **Apr 7, 2023** will have ability to configure hide/unhide fractions for whole "world", level or just unit.
+With [commit 1](https://github.com/Marisa-Chan/UA_source/commit/669d7a6b4755fec0d51e4dc6e13163025785f6ba) and [commit 2](https://github.com/Marisa-Chan/UA_source/commit/97b5f88142163351620ca0dedaae6c5b8e52af95) all builds after **Apr 7, 2023** have ability to configure hide/unhide factions for the whole "world", level or specific unit.
 
 ***
 
-### Do all modifies only in independent mod dir, do not modify original game!
+### Do all modifications only in an independent mod dir, do not modify original game!
 
 ***
 
-For set hidden fractions for whole "world" add into `world.ini`, into `begin_misc` section parameter `;#!hidden_fractions = fractionMask`
+To set hidden factions for the whole "world" modify `world.ini`, in `begin_misc` section parameter `;#!hidden_fractions = factionMask`
 
-Where's **fractionMask** is combination of fraction bits to be hide:
+Where **factionMask** is combination of faction bits to be hide:
 
 * **2** Resistance
 * **4** Sulg
@@ -17,7 +17,7 @@ Where's **fractionMask** is combination of fraction bits to be hide:
 * **32** BlackSect
 * **64** Ghor
 
-So, to hide BlackSect + Ghor 
+So, to hide BlackSect + Ghor:
 
 `;#!hidden_fractions = 96`
 
@@ -38,7 +38,7 @@ end
 ```
 
 
-For level file it will be same thing stored in ``begin_level`` section:
+For level file it will be the same thing stored in ``begin_level`` section:
 
 ```
 begin_level
@@ -60,12 +60,12 @@ end
 ***
 
 
-To hide only one unit implemented new parameter `;#!hidden` that's can be stored into `new_vehicle` or `modify_vehicle` sections and has "**yes/no**" values.
+To hide only one unit a new parameter `;#!hidden` was implemented that can be used in `new_vehicle` or `modify_vehicle` sections and has "**yes/no**" values.
 
 ***
 
-Additionally for some special scenarios units also may have `;#!unhide_radar` / `;#!add_unhide_radar` for `new_vehicle` or `modify_vehicle` sections.
+Additionally for some special scenarios units also may have `;#!unhide_radar` / `;#!add_unhide_radar` in `new_vehicle` or `modify_vehicle` sections.
 
-This value works the same as `radar` but for **unhide** hidden units and limited by radar value(it's stupid to "unhide", but do not see it). 
+This value works the same as `radar` but to **unhide** hidden units and is limited by radar value (it's stupid to "unhide", but do not see it). 
 
-Values is: `0 - disabled`, `[1, radar + 1]`. **1** is same range as `radar = 0` so maximum value is **radar + 1**
+Values are: `0 - disabled`, `[1, radar + 1]`. **1** is same range as `radar = 0` so maximum value is **radar + 1**
