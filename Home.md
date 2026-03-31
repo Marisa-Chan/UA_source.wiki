@@ -3,6 +3,7 @@ Welcome to the UA_source wiki!
 * [[Ubuntu|Compile on Ubuntu or Debian]]
 * [[Debian|Compile on Ubuntu or Debian]]
 * [[ArchLinux|Compile on ArchLinux]]
+* [[Fedora|Compile on Fedora]]
 * [[Windows (MSYS2)|Compile on windows with MSYS2]]
 * [[Windows XP|Compile on Windows XP with old MSYS2]]
 
